@@ -1,0 +1,8 @@
+{
+  "name": "OpenForm Pro",
+  "description": "A high-end, immersive form builder and survey platform with AI-powered form generation and premium animations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
